@@ -1,0 +1,135 @@
+{
+  "sitio": {
+    "dominio": "https://rojassilva.com",
+    "nombre": "Rojas Silva",
+    "nombre_legal": "Rojas Silva Escribanía",
+    "bajada": "Escribanía · San Juan",
+    "fundacion": "1971",
+    "registro": "Registro Notarial N.º 46",
+    "direccion": "Alem 164 Sur",
+    "ciudad": "Capital, San Juan",
+    "cp": "",
+    "telefono_fijo": "264 422-0204",
+    "telefono_fijo_e164": "+542644220204",
+    "whatsapp": "264 489-1677",
+    "whatsapp_e164": "5492644891677",
+    "mail": "escribania@rojassilva.com",
+    "horario": "Lunes a viernes de 8:30 a 17:30",
+    "horario_abre": "08:30",
+    "horario_cierra": "17:30",
+    "instagram": "https://www.instagram.com/rojas.silvalegal/",
+    "mapa_query": "Alem 164 Sur, San Juan, Argentina"
+  },
+  "escribana": {
+    "nombre": "Mariana Rojas Clariá",
+    "cargo": "Escribana titular",
+    "bio": [
+      "Abogada egresada de la Universidad Nacional de Córdoba (1986). Escribana titular del Registro Notarial N.º 46 de la Provincia de San Juan.",
+      "Continúa la tradición notarial del estudio fundado por el escribano Rojas Silva en 1971, con la misma premisa: que cada acto quede bien hecho desde el principio."
+    ]
+  },
+  "servicios": [
+    {
+      "slug": "escrituras-inmuebles",
+      "titulo": "Escrituras e inmuebles",
+      "titulo_seo": "Escrituras de compraventa e inmuebles en San Juan",
+      "descripcion_seo": "Escrituras de compraventa, donaciones, hipotecas y usufructo en San Juan. Qué documentación reunir para escriturar. Consultá por WhatsApp.",
+      "corto": "Compraventas, donaciones, hipotecas y todo acto sobre inmuebles, con estudio de títulos y certificados al día.",
+      "icono": "casa",
+      "intro": "Escriturar es el paso que da seguridad a la operación más importante de muchas familias. Estudiamos los antecedentes del inmueble, pedimos los certificados, preparamos la escritura y la inscribimos en el Registro, para que el título llegue a sus manos sin sorpresas.",
+      "actos": ["Escrituras de compraventa", "Donaciones", "Hipotecas y cancelaciones", "Usufructo", "Cesiones de derechos", "Reglamentos de propiedad horizontal", "Afectación a vivienda", "Estudio de títulos"],
+      "whatsapp": "Hola, quiero consultar por una escritura de un inmueble.",
+      "checklist": {
+        "tramite": "escritura de un inmueble",
+        "preguntas": [
+          {"legend": "¿Qué vas a hacer?", "tipo": "radio", "name": "rol", "opciones": [["vendo", "Vendo"], ["compro", "Compro"]]},
+          {"legend": "Tu situación", "tipo": "checkbox", "name": "sit", "opciones": [["casado", "Estoy casado/a o en unión convivencial"], ["herencia", "El inmueble viene de una herencia"], ["credito", "Compro con crédito hipotecario"], ["sociedad", "Interviene una sociedad"]]}
+        ],
+        "base": ["DNI vigente de cada persona que firma", "CUIT o CUIL de cada parte", "Datos de estado civil (y del cónyuge, si corresponde)"],
+        "extra": {
+          "vendo": ["Título de propiedad (escritura anterior)", "Última boleta del impuesto inmobiliario", "Última boleta de agua (OSSE) y de tasa municipal", "Plano o mensura, si lo tiene"],
+          "compro": ["Documentación que respalde el origen de los fondos"],
+          "casado": ["DNI del cónyuge o conviviente: puede necesitarse su conformidad"],
+          "herencia": ["Declaratoria de herederos o documentación de la sucesión"],
+          "credito": ["Carta de aprobación del banco y datos del oficial de crédito"],
+          "sociedad": ["Estatuto o contrato social y acta de designación de autoridades"]
+        }
+      },
+      "faq": [
+        ["¿Puedo empezar la consulta por WhatsApp?", "Sí. Contanos qué operación querés hacer y te indicamos los pasos, la documentación y te enviamos el presupuesto con honorarios, impuestos y gastos detallados por separado."],
+        ["¿Qué es el estudio de títulos?", "Es la revisión de los antecedentes del inmueble para verificar que quien vende puede hacerlo y que no hay defectos en la cadena de títulos. Es lo que da seguridad a quien compra."],
+        ["¿Cuándo recibo mi título?", "Después de la firma, la escritura se inscribe en el Registro de la Propiedad Inmueble. Te mantenemos al tanto del estado y te avisamos cuando el título está listo para retirar."]
+      ]
+    },
+    {
+      "slug": "poderes-y-autorizaciones",
+      "titulo": "Poderes y autorizaciones",
+      "titulo_seo": "Poder notarial y autorizaciones de viaje en San Juan",
+      "descripcion_seo": "Poderes generales y especiales, autorizaciones de viaje para menores y de manejo en San Juan. Qué llevar el día de la firma.",
+      "corto": "Poderes generales y especiales, autorizaciones de viaje para menores y autorizaciones de manejo.",
+      "icono": "pluma",
+      "intro": "Un poder bien redactado evita trámites repetidos y problemas a futuro. Te ayudamos a definir su alcance exacto, y preparamos autorizaciones de viaje y de manejo con la agilidad que suelen requerir.",
+      "actos": ["Poderes generales", "Poderes especiales", "Poderes para trámites judiciales y administrativos", "Revocación de poderes", "Autorizaciones de viaje para menores", "Autorizaciones de manejo"],
+      "whatsapp": "Hola, quiero consultar por un poder o una autorización.",
+      "checklist": {
+        "tramite": "poder o autorización",
+        "preguntas": [
+          {"legend": "¿Qué necesitás?", "tipo": "radio", "name": "tipo", "opciones": [["poder", "Un poder"], ["viaje", "Autorización de viaje"], ["manejo", "Autorización de manejo"]]}
+        ],
+        "base": ["DNI vigente de quien firma"],
+        "extra": {
+          "poder": ["Nombre completo, DNI y domicilio de la persona apoderada", "Para qué es el poder (qué trámites o bienes)", "Si es para un inmueble: datos del inmueble o su escritura"],
+          "viaje": ["DNI o pasaporte del menor", "Partida de nacimiento del menor", "Destino, fechas y, si corresponde, datos del acompañante"],
+          "manejo": ["Título o cédula del vehículo", "Nombre completo y DNI de la persona autorizada"]
+        }
+      },
+      "faq": [
+        ["¿Qué diferencia hay entre un poder general y uno especial?", "El general permite administrar asuntos de manera amplia; el especial se limita a los actos que se indican. Te recomendamos el alcance justo para lo que necesitás."],
+        ["¿Puedo revocar un poder?", "Sí. La revocación también se hace por escritura y conviene notificarla a la persona apoderada y a quienes corresponda."]
+      ]
+    },
+    {
+      "slug": "testamentos-y-autoproteccion",
+      "titulo": "Testamentos y autoprotección",
+      "titulo_seo": "Testamentos, donaciones y actos de autoprotección en San Juan",
+      "descripcion_seo": "Testamentos por escritura pública, donaciones y directivas anticipadas o actos de autoprotección en San Juan. Asesoramiento personalizado.",
+      "corto": "Testamentos por escritura pública, donaciones y actos de autoprotección para planificar con tranquilidad.",
+      "icono": "sello",
+      "intro": "Planificar a tiempo es una forma de cuidar a la familia. Te asesoramos con discreción sobre testamentos, donaciones y actos de autoprotección, para que tus decisiones queden claras y tengan plena validez.",
+      "actos": ["Testamentos por escritura pública", "Donaciones", "Actos de autoprotección", "Directivas anticipadas", "Planificación patrimonial familiar"],
+      "whatsapp": "Hola, quiero hacer una consulta sobre testamento o autoprotección.",
+      "faq": [
+        ["¿Qué es un acto de autoprotección?", "Es un documento en el que una persona deja indicadas, mientras puede hacerlo, sus decisiones sobre su salud, sus bienes y quién la asistiría si en el futuro no pudiera decidir por sí misma."],
+        ["¿Es confidencial?", "Sí. La consulta y el contenido del testamento son reservados."]
+      ]
+    },
+    {
+      "slug": "sociedades",
+      "titulo": "Empresas y sociedades",
+      "titulo_seo": "Constitución de sociedades y actas societarias en San Juan",
+      "descripcion_seo": "Constitución de sociedades, actas, fideicomisos y transferencia de fondo de comercio en San Juan. Escribanía con más de 50 años de trayectoria.",
+      "corto": "Constitución de sociedades, actas societarias, fideicomisos y transferencias de fondo de comercio.",
+      "icono": "edificio",
+      "intro": "Acompañamos a empresas y emprendedores en los actos que dan forma y seguridad a su negocio: desde la constitución de la sociedad hasta sus actas, reorganizaciones y fideicomisos.",
+      "actos": ["Constitución de sociedades", "Actas de directorio y asamblea", "Modificaciones de estatuto", "Fideicomisos", "Transferencia de fondo de comercio", "Certificación de libros y firmas societarias"],
+      "whatsapp": "Hola, quiero consultar por un trámite societario.",
+      "faq": [
+        ["¿Pueden certificar firmas en documentos de la empresa?", "Sí, certificamos firmas en contratos, actas y documentación societaria."]
+      ]
+    },
+    {
+      "slug": "certificaciones-y-actas",
+      "titulo": "Certificaciones y actas",
+      "titulo_seo": "Certificación de firmas, copias y actas notariales en San Juan",
+      "descripcion_seo": "Certificación de firmas y copias, actas de constatación y notificaciones notariales en San Juan. Atención de lunes a viernes.",
+      "corto": "Certificación de firmas y copias, actas de constatación y notificaciones con fe pública.",
+      "icono": "documento",
+      "intro": "Cuando un hecho o un documento necesita fe pública, intervenimos con rapidez: certificamos firmas y copias, labramos actas de constatación y realizamos notificaciones.",
+      "actos": ["Certificación de firmas", "Certificación de copias", "Actas de constatación", "Notificaciones notariales", "Actas de entrega de llaves", "Legalizaciones ante el Colegio Notarial"],
+      "whatsapp": "Hola, necesito una certificación o un acta notarial.",
+      "faq": [
+        ["¿Necesito turno para certificar una firma?", "Te recomendamos escribirnos antes por WhatsApp para confirmar qué documentación traer y coordinar el horario."]
+      ]
+    }
+  ]
+}
