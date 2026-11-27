@@ -37,28 +37,101 @@
       "corto": "Compraventas, donaciones, hipotecas y todo acto sobre inmuebles, con estudio de títulos y certificados al día.",
       "icono": "casa",
       "intro": "Escriturar es el paso que da seguridad a la operación más importante de muchas familias. Estudiamos los antecedentes del inmueble, pedimos los certificados, preparamos la escritura y la inscribimos en el Registro, para que el título llegue a sus manos sin sorpresas.",
-      "actos": ["Escrituras de compraventa", "Donaciones", "Hipotecas y cancelaciones", "Usufructo", "Cesiones de derechos", "Reglamentos de propiedad horizontal", "Afectación a vivienda", "Estudio de títulos"],
+      "actos": [
+        "Escrituras de compraventa",
+        "Donaciones",
+        "Hipotecas y cancelaciones",
+        "Usufructo",
+        "Cesiones de derechos",
+        "Reglamentos de propiedad horizontal",
+        "Afectación a vivienda",
+        "Estudio de títulos"
+      ],
       "whatsapp": "Hola, quiero consultar por una escritura de un inmueble.",
       "checklist": {
         "tramite": "escritura de un inmueble",
         "preguntas": [
-          {"legend": "¿Qué vas a hacer?", "tipo": "radio", "name": "rol", "opciones": [["vendo", "Vendo"], ["compro", "Compro"]]},
-          {"legend": "Tu situación", "tipo": "checkbox", "name": "sit", "opciones": [["casado", "Estoy casado/a o en unión convivencial"], ["herencia", "El inmueble viene de una herencia"], ["credito", "Compro con crédito hipotecario"], ["sociedad", "Interviene una sociedad"]]}
+          {
+            "legend": "¿Qué vas a hacer?",
+            "tipo": "radio",
+            "name": "rol",
+            "opciones": [
+              [
+                "vendo",
+                "Vendo"
+              ],
+              [
+                "compro",
+                "Compro"
+              ]
+            ]
+          },
+          {
+            "legend": "Tu situación",
+            "tipo": "checkbox",
+            "name": "sit",
+            "opciones": [
+              [
+                "casado",
+                "Estoy casado/a o en unión convivencial"
+              ],
+              [
+                "herencia",
+                "El inmueble viene de una herencia"
+              ],
+              [
+                "credito",
+                "Compro con crédito hipotecario"
+              ],
+              [
+                "sociedad",
+                "Interviene una sociedad"
+              ]
+            ]
+          }
         ],
-        "base": ["DNI vigente de cada persona que firma", "CUIT o CUIL de cada parte", "Datos de estado civil (y del cónyuge, si corresponde)"],
+        "base": [
+          "DNI vigente de cada persona que firma",
+          "CUIT o CUIL de cada parte",
+          "Datos de estado civil (y del cónyuge, si corresponde)"
+        ],
         "extra": {
-          "vendo": ["Título de propiedad (escritura anterior)", "Última boleta del impuesto inmobiliario", "Última boleta de agua (OSSE) y de tasa municipal", "Plano o mensura, si lo tiene"],
-          "compro": ["Documentación que respalde el origen de los fondos"],
-          "casado": ["DNI del cónyuge o conviviente: puede necesitarse su conformidad"],
-          "herencia": ["Declaratoria de herederos o documentación de la sucesión"],
-          "credito": ["Carta de aprobación del banco y datos del oficial de crédito"],
-          "sociedad": ["Estatuto o contrato social y acta de designación de autoridades"]
+          "vendo": [
+            "Título de propiedad (escritura anterior)",
+            "Última boleta del impuesto inmobiliario",
+            "Última boleta de agua (OSSE) y de tasa municipal",
+            "Plano o mensura, si lo tiene"
+          ],
+          "compro": [
+            "Documentación que respalde el origen de los fondos"
+          ],
+          "casado": [
+            "DNI del cónyuge o conviviente: puede necesitarse su conformidad"
+          ],
+          "herencia": [
+            "Declaratoria de herederos o documentación de la sucesión"
+          ],
+          "credito": [
+            "Carta de aprobación del banco y datos del oficial de crédito"
+          ],
+          "sociedad": [
+            "Estatuto o contrato social y acta de designación de autoridades"
+          ]
         }
       },
       "faq": [
-        ["¿Puedo empezar la consulta por WhatsApp?", "Sí. Contanos qué operación querés hacer y te indicamos los pasos, la documentación y te enviamos el presupuesto con honorarios, impuestos y gastos detallados por separado."],
-        ["¿Qué es el estudio de títulos?", "Es la revisión de los antecedentes del inmueble para verificar que quien vende puede hacerlo y que no hay defectos en la cadena de títulos. Es lo que da seguridad a quien compra."],
-        ["¿Cuándo recibo mi título?", "Después de la firma, la escritura se inscribe en el Registro de la Propiedad Inmueble. Te mantenemos al tanto del estado y te avisamos cuando el título está listo para retirar."]
+        [
+          "¿Puedo empezar la consulta por WhatsApp?",
+          "Sí. Contanos qué operación querés hacer y te indicamos los pasos, la documentación y te enviamos el presupuesto con honorarios, impuestos y gastos detallados por separado."
+        ],
+        [
+          "¿Qué es el estudio de títulos?",
+          "Es la revisión de los antecedentes del inmueble para verificar que quien vende puede hacerlo y que no hay defectos en la cadena de títulos. Es lo que da seguridad a quien compra."
+        ],
+        [
+          "¿Cuándo recibo mi título?",
+          "Después de la firma, la escritura se inscribe en el Registro de la Propiedad Inmueble. Te mantenemos al tanto del estado y te avisamos cuando el título está listo para retirar."
+        ]
       ]
     },
     {
@@ -69,23 +142,67 @@
       "corto": "Poderes generales y especiales, autorizaciones de viaje para menores y autorizaciones de manejo.",
       "icono": "pluma",
       "intro": "Un poder bien redactado evita trámites repetidos y problemas a futuro. Te ayudamos a definir su alcance exacto, y preparamos autorizaciones de viaje y de manejo con la agilidad que suelen requerir.",
-      "actos": ["Poderes generales", "Poderes especiales", "Poderes para trámites judiciales y administrativos", "Revocación de poderes", "Autorizaciones de viaje para menores", "Autorizaciones de manejo"],
+      "actos": [
+        "Poderes generales",
+        "Poderes especiales",
+        "Poderes para trámites judiciales y administrativos",
+        "Revocación de poderes",
+        "Autorizaciones de viaje para menores",
+        "Autorizaciones de manejo"
+      ],
       "whatsapp": "Hola, quiero consultar por un poder o una autorización.",
       "checklist": {
         "tramite": "poder o autorización",
         "preguntas": [
-          {"legend": "¿Qué necesitás?", "tipo": "radio", "name": "tipo", "opciones": [["poder", "Un poder"], ["viaje", "Autorización de viaje"], ["manejo", "Autorización de manejo"]]}
+          {
+            "legend": "¿Qué necesitás?",
+            "tipo": "radio",
+            "name": "tipo",
+            "opciones": [
+              [
+                "poder",
+                "Un poder"
+              ],
+              [
+                "viaje",
+                "Autorización de viaje"
+              ],
+              [
+                "manejo",
+                "Autorización de manejo"
+              ]
+            ]
+          }
         ],
-        "base": ["DNI vigente de quien firma"],
+        "base": [
+          "DNI vigente de quien firma"
+        ],
         "extra": {
-          "poder": ["Nombre completo, DNI y domicilio de la persona apoderada", "Para qué es el poder (qué trámites o bienes)", "Si es para un inmueble: datos del inmueble o su escritura"],
-          "viaje": ["DNI o pasaporte del menor", "Partida de nacimiento del menor", "Destino, fechas y, si corresponde, datos del acompañante"],
-          "manejo": ["Título o cédula del vehículo", "Nombre completo y DNI de la persona autorizada"]
+          "poder": [
+            "Nombre completo, DNI y domicilio de la persona apoderada",
+            "Para qué es el poder (qué trámites o bienes)",
+            "Si es para un inmueble: datos del inmueble o su escritura"
+          ],
+          "viaje": [
+            "DNI o pasaporte del menor",
+            "Partida de nacimiento del menor",
+            "Destino, fechas y, si corresponde, datos del acompañante"
+          ],
+          "manejo": [
+            "Título o cédula del vehículo",
+            "Nombre completo y DNI de la persona autorizada"
+          ]
         }
       },
       "faq": [
-        ["¿Qué diferencia hay entre un poder general y uno especial?", "El general permite administrar asuntos de manera amplia; el especial se limita a los actos que se indican. Te recomendamos el alcance justo para lo que necesitás."],
-        ["¿Puedo revocar un poder?", "Sí. La revocación también se hace por escritura y conviene notificarla a la persona apoderada y a quienes corresponda."]
+        [
+          "¿Qué diferencia hay entre un poder general y uno especial?",
+          "El general permite administrar asuntos de manera amplia; el especial se limita a los actos que se indican. Te recomendamos el alcance justo para lo que necesitás."
+        ],
+        [
+          "¿Puedo revocar un poder?",
+          "Sí. La revocación también se hace por escritura y conviene notificarla a la persona apoderada y a quienes corresponda."
+        ]
       ]
     },
     {
@@ -96,11 +213,23 @@
       "corto": "Testamentos por escritura pública, donaciones y actos de autoprotección para planificar con tranquilidad.",
       "icono": "sello",
       "intro": "Planificar a tiempo es una forma de cuidar a la familia. Te asesoramos con discreción sobre testamentos, donaciones y actos de autoprotección, para que tus decisiones queden claras y tengan plena validez.",
-      "actos": ["Testamentos por escritura pública", "Donaciones", "Actos de autoprotección", "Directivas anticipadas", "Planificación patrimonial familiar"],
+      "actos": [
+        "Testamentos por escritura pública",
+        "Donaciones",
+        "Actos de autoprotección",
+        "Directivas anticipadas",
+        "Planificación patrimonial familiar"
+      ],
       "whatsapp": "Hola, quiero hacer una consulta sobre testamento o autoprotección.",
       "faq": [
-        ["¿Qué es un acto de autoprotección?", "Es un documento en el que una persona deja indicadas, mientras puede hacerlo, sus decisiones sobre su salud, sus bienes y quién la asistiría si en el futuro no pudiera decidir por sí misma."],
-        ["¿Es confidencial?", "Sí. La consulta y el contenido del testamento son reservados."]
+        [
+          "¿Qué es un acto de autoprotección?",
+          "Es un documento en el que una persona deja indicadas, mientras puede hacerlo, sus decisiones sobre su salud, sus bienes y quién la asistiría si en el futuro no pudiera decidir por sí misma."
+        ],
+        [
+          "¿Es confidencial?",
+          "Sí. La consulta y el contenido del testamento son reservados."
+        ]
       ]
     },
     {
@@ -111,25 +240,79 @@
       "corto": "Constitución de sociedades, actas societarias, fideicomisos y transferencias de fondo de comercio.",
       "icono": "edificio",
       "intro": "Acompañamos a empresas y emprendedores en los actos que dan forma y seguridad a su negocio: desde la constitución de la sociedad hasta sus actas, reorganizaciones y fideicomisos.",
-      "actos": ["Constitución de sociedades", "Actas de directorio y asamblea", "Modificaciones de estatuto", "Fideicomisos", "Transferencia de fondo de comercio", "Certificación de libros y firmas societarias"],
+      "actos": [
+        "Constitución de sociedades",
+        "Actas de directorio y asamblea",
+        "Modificaciones de estatuto",
+        "Fideicomisos",
+        "Transferencia de fondo de comercio",
+        "Certificación de libros y firmas societarias"
+      ],
       "whatsapp": "Hola, quiero consultar por un trámite societario.",
       "faq": [
-        ["¿Pueden certificar firmas en documentos de la empresa?", "Sí, certificamos firmas en contratos, actas y documentación societaria."]
+        [
+          "¿Pueden certificar firmas en documentos de la empresa?",
+          "Sí, certificamos firmas en contratos, actas y documentación societaria."
+        ]
       ]
     },
     {
       "slug": "certificaciones-y-actas",
       "titulo": "Certificaciones y actas",
       "titulo_seo": "Certificación de firmas, copias y actas notariales en San Juan",
-      "descripcion_seo": "Certificación de firmas y copias, actas de constatación y notificaciones notariales en San Juan. Atención de lunes a viernes.",
-      "corto": "Certificación de firmas y copias, actas de constatación y notificaciones con fe pública.",
+      "descripcion_seo": "Certificación de firmas y copias, actas de constatación, actas de despido y notificaciones notariales en San Juan. Atención de lunes a viernes.",
+      "corto": "Certificación de firmas y copias, actas de constatación, de despido y notificaciones con fe pública.",
       "icono": "documento",
       "intro": "Cuando un hecho o un documento necesita fe pública, intervenimos con rapidez: certificamos firmas y copias, labramos actas de constatación y realizamos notificaciones.",
-      "actos": ["Certificación de firmas", "Certificación de copias", "Actas de constatación", "Notificaciones notariales", "Actas de entrega de llaves", "Legalizaciones ante el Colegio Notarial"],
+      "actos": [
+        "Certificación de firmas",
+        "Certificación de copias",
+        "Actas de constatación",
+        "Notificaciones notariales",
+        "Actas de despido",
+        "Actas de entrega de llaves",
+        "Legalizaciones ante el Colegio Notarial"
+      ],
       "whatsapp": "Hola, necesito una certificación o un acta notarial.",
       "faq": [
-        ["¿Necesito turno para certificar una firma?", "Te recomendamos escribirnos antes por WhatsApp para confirmar qué documentación traer y coordinar el horario."]
+        [
+          "¿Necesito turno para certificar una firma?",
+          "Te recomendamos escribirnos antes por WhatsApp para confirmar qué documentación traer y coordinar el horario."
+        ]
       ]
     }
-  ]
+  ],
+  "explicaciones_actos": {
+    "Escrituras de compraventa": "Formaliza la venta de un inmueble. Antes de firmar estudiamos los antecedentes y pedimos los certificados; después de la firma inscribimos la escritura en el Registro para que el comprador quede como titular.",
+    "Donaciones": "Transfiere un bien sin precio, por ejemplo de padres a hijos. Te asesoramos sobre cómo hacerla para evitar problemas en una venta futura o en la herencia.",
+    "Hipotecas y cancelaciones": "La hipoteca garantiza un préstamo con un inmueble, como en los créditos bancarios. Cuando la deuda se paga, la cancelación la levanta y el inmueble queda libre.",
+    "Usufructo": "Permite que una persona use un inmueble y aproveche sus frutos (vivirlo, alquilarlo) mientras la propiedad queda a nombre de otra. Es habitual cuando los padres donan a los hijos y se reservan el uso.",
+    "Cesiones de derechos": "Transfiere derechos que alguien tiene sobre un bien sin ser todavía su dueño pleno, por ejemplo derechos hereditarios o derivados de un boleto de compraventa.",
+    "Reglamentos de propiedad horizontal": "Es el documento que divide un edificio o complejo en unidades independientes y fija las reglas de convivencia, las partes comunes y la proporción de expensas de cada unidad.",
+    "Afectación a vivienda": "Protege la vivienda familiar frente a deudas posteriores a la afectación. Se hace por escritura y se inscribe en el Registro.",
+    "Estudio de títulos": "Es la revisión de la historia del inmueble: verificamos que quien vende puede hacerlo y que no hay defectos en las transmisiones anteriores. Da seguridad a quien compra o presta dinero.",
+    "Poderes generales": "Autorizan a otra persona a administrar tus asuntos de forma amplia, por ejemplo cobrar, pagar o hacer trámites en tu nombre.",
+    "Poderes especiales": "Autorizan a otra persona a hacer un acto determinado, como vender un inmueble puntual o firmar un contrato. Se limitan exactamente a lo que indicás.",
+    "Poderes para trámites judiciales y administrativos": "Permiten que un abogado u otra persona te represente ante juzgados, organismos públicos o reparticiones sin que tengas que ir en persona.",
+    "Revocación de poderes": "Deja sin efecto un poder otorgado antes. Conviene hacerla por escritura y notificarla a la persona apoderada y a quienes corresponda.",
+    "Autorizaciones de viaje para menores": "Permiten que un menor viaje solo o con una sola persona adulta cuando no viaja con ambos padres. Indican destino, fechas y acompañante.",
+    "Autorizaciones de manejo": "Autorizan a otra persona a conducir tu vehículo, con la firma certificada para que tenga validez ante controles.",
+    "Testamentos por escritura pública": "Dejás expresada tu voluntad sobre tus bienes ante la escribana, con testigos. El testamento queda guardado en el protocolo, lo que evita que se pierda o se discuta.",
+    "Actos de autoprotección": "Documento en el que indicás, mientras podés hacerlo, quién te asistiría y qué decisiones tomar sobre tu salud y tus bienes si en el futuro no pudieras decidir por vos.",
+    "Directivas anticipadas": "Instrucciones sobre los tratamientos médicos que aceptás o rechazás para el caso de que no puedas expresarlo en ese momento.",
+    "Planificación patrimonial familiar": "Te ayudamos a ordenar cómo se transmitirán tus bienes (donaciones, usufructo, testamento, sociedades) para dar tranquilidad a tu familia y evitar conflictos.",
+    "Constitución de sociedades": "Redactamos el estatuto y formalizamos la creación de la sociedad (SRL, SA, SAS u otras), con los datos para su inscripción.",
+    "Actas de directorio y asamblea": "Dejan constancia de las decisiones de la sociedad, como aprobar balances, designar autoridades o aumentar el capital.",
+    "Modificaciones de estatuto": "Cambios al contrato social: domicilio, objeto, capital, administración o ingreso y salida de socios.",
+    "Fideicomisos": "Una persona transfiere bienes a un fiduciario para que los administre en beneficio de otros, por ejemplo para construir un edificio o proteger un patrimonio familiar.",
+    "Transferencia de fondo de comercio": "Formaliza la venta de un negocio en marcha (local, clientela, nombre, instalaciones) con los recaudos que protegen al comprador.",
+    "Certificación de libros y firmas societarias": "Certificamos las firmas de autoridades en documentación de la empresa y asistimos con los libros sociales.",
+    "Certificación de firmas": "La escribana da fe de que la firma de un documento pertenece a quien firma ante ella. Se usa en contratos, formularios bancarios, autorizaciones y muchos trámites.",
+    "Certificación de copias": "Certifica que una copia es fiel al documento original que se presenta, para que tenga validez sin entregar el original.",
+    "Actas de constatación": "La escribana deja constancia del estado de un lugar, de un hecho o del contenido de una página web o mensaje, para que sirva como prueba.",
+    "Notificaciones notariales": "Entregamos una comunicación formal (por ejemplo una intimación o una revocación) dejando constancia de la entrega y de su contenido.",
+    "Actas de entrega de llaves": "Constatan la entrega de un inmueble, el estado en que se encuentra y la fecha, útil al terminar un alquiler o una venta.",
+    "Legalizaciones ante el Colegio Notarial": "Cuando un documento notarial se va a usar fuera de la provincia o del país, gestionamos su legalización ante el Colegio Notarial.",
+    "Actas de despido": "La escribana se presenta ante el trabajador y le comunica formalmente el despido o una intimación laboral, dejando constancia de la entrega, la fecha y la respuesta. Así queda una prueba indiscutible de que la comunicación se hizo."
+  }
 }

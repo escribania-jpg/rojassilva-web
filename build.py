@@ -22,10 +22,46 @@ ICONS = {
  "documento": '<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h7"/>',
  "wa": '<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M8.5 8.6c.2-.5.5-.6.8-.6h.5c.2 0 .4 0 .6.5l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.2-.2.3 0 .6a6 6 0 0 0 2.9 2.6c.3.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.5.7c.3.1.4.2.4.4 0 .6-.3 1.3-.9 1.6-.6.3-1.5.5-3.3-.3a9.4 9.4 0 0 1-4.3-4.3c-.6-1.3-.5-2.3.1-3Z" fill="currentColor" stroke="none"/>',
  "tel": '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
+ "regalo": '<rect x="4" y="9" width="16" height="11"/><path d="M3 9h18v-2H3zM12 7v13"/><path d="M12 7c-2-3-5-3-5-1s3 1 5 1c2 0 5 1 5-1s-3-2-5 1"/>',
+ "banco": '<path d="M3 9.5 12 4l9 5.5"/><path d="M5 10v7M9.5 10v7M14.5 10v7M19 10v7M3 20h18"/>',
+ "hoja": '<path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19 13 11"/>',
+ "intercambio": '<path d="M4 8h14l-3-3M20 16H6l3 3"/>',
+ "llave": '<circle cx="8" cy="14" r="4"/><path d="M11 11l8-8M16 6l2 2M14 8l2 2"/>',
+ "escudo": '<path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6z"/><path d="M9 12.5l2 2 4-4"/>',
+ "lupa": '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5h5"/>',
+ "avion": '<path d="M3 13l18-8-6 16-3-7z"/><path d="M12 14l3-3"/>',
+ "auto": '<path d="M4 16v-4l2-5h12l2 5v4"/><path d="M3 16h18v2H3z"/><circle cx="7.5" cy="13" r="1"/><circle cx="16.5" cy="13" r="1"/>',
+ "revocar": '<path d="M6 3h9l4 4v14H6z"/><path d="M9.5 11.5l5 5M14.5 11.5l-5 5"/>',
+ "corazon": '<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10Z"/>',
+ "familia": '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20c0-3.5 2.2-6 5-6s5 2.5 5 6M13.5 20c0-2.8 1.5-5 3.5-5s3.5 2.2 3.5 5"/>',
+ "maletin": '<rect x="3" y="7" width="18" height="13"/><path d="M9 7V4h6v3M3 12h18"/>',
+ "acta": '<path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h3"/>',
+ "check": '<path d="M6 3h9l4 4v14H6z"/><path d="M9 13.5l2 2 4.5-4.5"/>',
+ "copia": '<rect x="8" y="8" width="12" height="13"/><path d="M5 16V4h11"/>',
+ "ojo": '<path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.8"/>',
+ "sobre": '<rect x="3" y="6" width="18" height="13"/><path d="M3 7l9 6 9-6"/>',
+ "libro": '<path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/>',
+ "balanza": '<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6h6zM19 7l-3 6h6z"/>',
+ "despido": '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.6 2.7-6.2 6-6.2s6 2.6 6 6.2M16 11h5"/>',
  "pin": '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/>',
 }
 def icon(name, cls="ico"):
     return f'<svg class="{cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICONS[name]}</svg>'
+
+# Ícono para cada acto de la lista "Qué hacemos" (por palabra clave, en orden)
+ACT_ICONS = [
+    ("compraventa", "casa"), ("donaci", "regalo"), ("hipoteca", "banco"), ("usufructo", "hoja"),
+    ("cesi", "intercambio"), ("propiedad horizontal", "edificio"), ("vivienda", "escudo"),
+    ("estudio de t", "lupa"), ("revocaci", "revocar"), ("viaje", "avion"), ("manejo", "auto"),
+    ("judiciales", "balanza"), ("poder", "pluma"), ("testamento", "sello"), ("autoprotecci", "corazon"),
+    ("directivas", "corazon"), ("familiar", "familia"), ("constituci", "maletin"), ("estatuto", "acta"),
+    ("constataci", "ojo"), ("llaves", "llave"), ("despido", "despido"), ("acta", "acta"), ("fideicomiso", "escudo"), ("fondo de comercio", "intercambio"), ("libros", "libro"),
+    ("firma", "check"), ("copia", "copia"), ("constataci", "ojo"), ("notificaci", "sobre"),
+    ("llaves", "llave"), ("legalizaci", "sello"),
+]
+def act_icon(texto):
+    s = texto.lower()
+    return next((ic for k, ic in ACT_ICONS if k in s), "documento")
 
 def wa(text):
     return f"https://wa.me/{S['whatsapp_e164']}?text={urllib.parse.quote(text)}"
@@ -269,7 +305,11 @@ def checklist_html(s):
 <script type="application/json" id="data-{s['slug']}">{data}</script>"""
 
 def service_page(s):
-    actos = "".join(f"<li>{e(a)}</li>" for a in s["actos"])
+    EXPL = C.get("explicaciones_actos", {})
+    actos = "".join(
+        (f'<li><details><summary>{icon(act_icon(a), "act-ico")}<span>{e(a)}</span></summary><p>{e(EXPL[a])}</p></details></li>'
+         if a in EXPL else f"<li>{icon(act_icon(a), 'act-ico')}<span>{e(a)}</span></li>")
+        for a in s["actos"])
     faqs = "".join(f'<details class="faq"><summary>{e(q)}</summary><div><p>{e(a)}</p></div></details>' for q, a in s.get("faq", []))
     otros = "".join(f'<li><a href="/{o["slug"]}/">{e(o["titulo"])}</a></li>' for o in SERV if o is not s)
     body = f"""
