@@ -114,6 +114,8 @@ def page(path, title, desc, body, extra_ld="", current="", home=False):
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}"><meta property="og:image" content="{S['dominio']}/assets/img/og.jpg">
 <meta name="theme-color" content="#0c2550">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon-192.png" sizes="192x192" type="image/png">
 <link rel="icon" href="/assets/img/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,6 +356,7 @@ def build():
     (OUT).mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
     (OUT / "assets/img/favicon.svg").write_text(FAVICON, encoding="utf-8")
+    shutil.move(str(OUT / "assets/favicon.ico"), str(OUT / "favicon.ico"))  # Google busca /favicon.ico en la raíz
     (OUT / "index.html").write_text(home(), encoding="utf-8")
     for s in SERV:
         d = OUT / s["slug"]; d.mkdir()
